@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videos</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #103367;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: linear-gradient(135deg, #fff, #fff);
+      color:#2d89ef;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .accordion {
+      width: 90%;
+      max-width: 900px;
+      margin: 30px auto;
+    }
+
+    .accordion-item {
+      background: white;
+      border-radius: 12px;
+      margin-bottom: 15px;
+      overflow: hidden;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+    }
+
+    .accordion-item:hover {
+      transform: scale(1.02);
+    }
+
+    .accordion-header {
+      padding: 18px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 18px;
+      font-weight: bold;
+      background: #ffffff;
+      border-bottom: 1px solid #eee;
+    }
+
+    .accordion-header i {
+      transition: transform 0.3s ease;
+      font-size: 18px;
+      color: #2d89ef;
+    }
+
+    .accordion-header.active i {
+      transform: rotate(90deg);
+    }
+
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      background: #f8faff;
+      padding: 0 18px;
+      transition: max-height 0.4s ease, padding 0.3s ease;
+    }
+
+    .accordion-content.show {
+      padding: 18px;
+    }
+
+    .video-link {
+      display: block;
+      padding: 10px;
+      margin: 8px 0;
+      background: white;
+      border-radius: 8px;
+      color: #2d89ef;
+      text-decoration: none;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .video-link:hover {
+      background: #e8f1ff;
+      transform: translateX(5px);
+    }
+  </style>
+</head>
+<body>
+
+  <header>Videos 🎥</header>
+
+  <div class="accordion">
+    <!-- Example: Level 1 - Term 1 -->
+    <div class="accordion-item">
+      <div class="accordion-header">
+        Level 1 - Semester 1
+        <i class="fas fa-chevron-right"></i>
+      </div>
+      <div class="accordion-content">
+        <a class="video-link" href="https://youtube.com/playlist?list=PLx94soecWceYbojjBJv90NfwVBqevDmCp&si=0G9KHypz6AfHosyQ">Math 1</a>
+        <a class="video-link" href="https://youtube.com/playlist?list=PLsnvpvHuTUbDQZEakmW9YzwGxHTO9VlUR&si=0zftSoUEWaBz7_Ae">Introduction to computer science</a>
+        <a class="video-link" href="https://youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS&si=EC_mxwaaP5BflCvM">Programming 1</a>
+        <a class="video-link" href="https://youtube.com/playlist?list=PLuXY3ddo_8nzrO74UeZQVZOb5-wIS6krJ&si=NAbtERbgg8j-p_Xn">Information System</a>
+        <a class="video-link" href="https://youtube.com/playlist?list=PLxIvc-MGOs6gZlMVYOOEtUHJmfUquCjwz&si=QlPb9flCnOTWhcqp">Discrete Mathematics</a>
+      </div>
+    </div>
+
+    <!-- Repeat for the other 7 sections -->
+    <div class="accordion-item">
+      <div class="accordion-header">
+        Level 1 - Semester 2
+        <i class="fas fa-chevron-right"></i>
+      </div>
+      <div class="accordion-content">
+        <a class="video-link" href="https://youtube.com/playlist?list=PL4nEjNNPNm2H1CoW8kTfFyb42X_MgLjnc&si=It7z_j9FkmpQypcW">Math 2</a>
+        <a class="video-link" href="https://youtube.com/playlist?list=PLVtqdqm04S7J7jNbwyNdp2G_J5sk0wQZh&si=LUV95rxNNBA78idq">Electronics</a>
+        <a class="video-link" href="https://youtube.com/playlist?list=PL8DDsWuvM_EXVdXvLzDJGEOwiMsKU2srp&si=O-c-GLbJj_t1g6s5">Programming 2</a>
+        <a class="video-link" href="https://youtube.com/playlist?list=PLof3yw6ZFPFg5W3Z3sv6GzY6WvvXBqtnD&si=75fMAqCHeHl5hRNu">Introduction to data science</a>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header">
+        Level 2 - Semester 1
+        <i class="fas fa-chevron-right"></i>
+      </div>
+      <div class="accordion-content">
+        <a class="video-link" href="#">Statistics and Probability</a>
+        <a class="video-link" href="#">Data structures and Algorithms</a>
+        <a class="video-link" href="#">Artificial Intelligence</a>
+        <a class="video-link" href="#">Logic circuit design</a>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header">
+        Level 2 - Semester 2
+        <i class="fas fa-chevron-right"></i>
+      </div>
+      <div class="accordion-content">
+        
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header">
+        Level 3 - Semester 1
+        <i class="fas fa-chevron-right"></i>
+      </div>
+      <div class="accordion-content">
+      
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header">
+        Level 3 - Semester 2
+        <i class="fas fa-chevron-right"></i>
+      </div>
+      <div class="accordion-content">
+        
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header">
+        Level 4 - Semester 1
+        <i class="fas fa-chevron-right"></i>
+      </div>
+      <div class="accordion-content">
+      
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header">
+        Level 4 - Semester 2
+        <i class="fas fa-chevron-right"></i>
+      </div>
+      <div class="accordion-content">
+      
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll(".accordion-header").forEach(header => {
+      header.addEventListener("click", () => {
+        const content = header.nextElementSibling;
+        const icon = header.querySelector("i");
+
+        if (content.classList.contains("show")) {
+          content.classList.remove("show");
+          icon.style.transform = "rotate(0deg)";
+          content.style.maxHeight = null;
+        } else {
+          document.querySelectorAll(".accordion-content").forEach(c => {
+            c.classList.remove("show");
+            c.style.maxHeight = null;
+            c.previousElementSibling.querySelector("i").style.transform = "rotate(0deg)";
+          });
+          content.classList.add("show");
+          icon.style.transform = "rotate(90deg)";
+          content.style.maxHeight = content.scrollHeight + "px";
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
